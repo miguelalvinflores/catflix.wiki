@@ -39,7 +39,8 @@
 ## Cat Videos
 ### Viewing Videos
 - As a logged-in user, I want to be able to view a selection of cat videos.
-  * When I'm on the ```/home``` page:
+  * When I'm on the ```/browse``` page:
+    + I can choose which profile I want to view as, from the profiles in my account.
     + I can view a list of videos.
       + ... so that I can choose what I want to watch.
     + I can hover over the video to get a video thumbnail.
@@ -48,6 +49,20 @@
 - As a logged-in user, I want to be able to view a specific video.
   * When I'm on the ```/watch/:id``` page:
     + I can view the video, on an interactive player.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ### Updating Products
 - As a logged-in user, I want to be able to edit my Product Launches by clicking an Edit button associated with the Product Launch anywhere that product appears.
   * When I'm on the ```/products```, ```/products/:id```, or ```/users/:id/products``` pages:

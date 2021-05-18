@@ -3,6 +3,9 @@ Welcome to the Catflix wiki!
 ## [Feature List](./feature-list)
 List of features needed for the minimum viable product, MVP
 
+## [User Stories and Acceptance Criteria](./user-stories)
+List of user stories for each feature and their respective acceptance criteria
+
 ## [Database Schema](./database-schema)
 Schema of the PostgreSQL database
 

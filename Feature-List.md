@@ -31,6 +31,6 @@
 - Tags of different categories created by webmasters/developers, containing videos.
 - Users can filter by tags
 ## Bonus: Playlist
-- will autoplay another video after the current one is done
+- Will autoplay another video after the current one is done
 ## Bonus: Watch Something
 - Will play a random video with the option of looking at the "next" random video or sticking to the video after 15 seconds.

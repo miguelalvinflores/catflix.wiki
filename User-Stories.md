@@ -11,7 +11,7 @@
 - As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
   * When I'm on the ```/signup``` page:
     + I would like to be able to enter my email, and preferred password on a clearly laid out form.
-    + I would like the website to log me in upon successful completion of the sign-up form.
+    + I would like the website to log me and redirect to the ```/browse``` page in upon successful completion of the sign-up form.
       + ... so that I can seamlessly access the site's functionality.
   * When I enter invalid data on the sign-up form:
     + I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
@@ -47,51 +47,35 @@
       + ... so that I can view more information about a video I might be interested in watching.
       + Bonus: ... so that I can bookmark the video to watch later, or remove a previously placed bookmark.
 - As a logged-in user, I want to be able to view a specific video.
-  * When I'm on the ```/watch/:id``` page:
+  * When I'm on the ```/watch/:videoId``` page:
     + I can view the video, on an interactive player.
+    + I can watch a randomly selected video (Watch a video)
+## Profile Page / Account Settings
+### Profiles
+- As a logged-in user
+  * While on the ```/account/:userId``` page
+    + I can ADD/DELETE profiles (up to 5) each with their own likes and bookmarks
+      + ... UPDATE my profile settings such as: username, icon
+      + ... UPDATE my account credentials
+      + ... BONUS: change my membership plan
+      + ... DELETE my account by cancelling membership
+    + I can switch my current profile
+## Searching Videos
+### Search
+- As a logged-in user
+  * While on the ```/browse``` page
+    + I can search videos using a search text field 
+    + I can search by actors, movie title, directors
+  * Bonus: Reactive search function that instantly displays matching videos upon changes in user input
+### BONUS: Tag/Filter Search
+- As a logged-in user
+  * While on the ```/browse``` page
+    + I can filter through videos by movie/video tags
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-### Updating Products
-- As a logged-in user, I want to be able to edit my Product Launches by clicking an Edit button associated with the Product Launch anywhere that product appears.
-  * When I'm on the ```/products```, ```/products/:id```, or ```/users/:id/products``` pages:
-    + I can click "Edit" to make permanent changes to the Product Launches I have posted.
-      + ... so that I can fix any errors I make in my launched products.
-### Deleting Products
-- As a logged-in user, I want to be able to delete my Product Launches by clicking a Delete button associated with the product anywhere that product appears.
-  * When I'm on the ```/products```, ```/products/:id```, or ```/users/:id/products``` pages:
-    + I can click "Delete" to permanently delete a Product Launch I have posted.
-      + ... so that when I launch a product by mistake, I can easily remove it.
-
-## Comments
-### Create Comments
-- As a logged-in user, I want to be able to post new comments.
-  * When I'm on the ```/products/:id``` page:
-    + I can write and submit a new product comment.
-      + ... so that I can share my thoughts with the product creator and fellow product hunters.
-### Viewing Comments
-- As a logged-in or logged-out user, I want to be able to view a selection of the most recent comments.
-  * When I'm on the ```/products/:id``` page:
-    + I can view all the associated product's comments.
-      + ... so that I can read and interact with the thoughts/reviews of fellow users.
-### Updating Comments
-- As a logged-in user, I want to be able to edit my Comments by clicking an Edit button associated with the Comment anywhere that comment appears.
-  * When I'm on the ```/products```, ```/products/:id```, or ```/users/:id/products``` pages:
-    + I can click "Edit" to make permanent changes to the Product Launches I have posted.
-      + ... so that I can fix any errors I make in my comments.
-### Deleting Comments
-- As a logged-in user, I want to be able to delete my comments by clicking a Delete button associated with the product anywhere that product appears.
-  * When I'm on the ```/products```, ```/products/:id```, or ```/users/:id/products``` pages:
-    + I can click "Delete" to permanently delete a comment I have posted.
-      + ... so that when I realize I shouldn't have publicly said something, I can easily remove it.
+## Bookmarks
+- As a logged-in user
+  * While on the ```/browse``` page
+    + I can ADD/DELETE bookmarks when I hover over the movie component and click on the bookmark icon
+  * While on the ```/bookmarks/:userId``` page
+    + I can view and DELETE bookmarks for my profile
+    

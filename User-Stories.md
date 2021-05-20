@@ -36,6 +36,16 @@
     + I can log out of my account and be redirected to the landing page.    
       + ... so that I can easily log out to keep my information secure.
       + Bonus: ... and receive a message that confirms I have been logged out.
+## Profile Page / Account Settings
+### Profiles
+- As a logged-in user
+  * While on the ```/account/:userId``` page
+    + I can ADD/DELETE profiles (up to 5) each with their own likes and bookmarks
+      + ... UPDATE my profile settings such as: username, icon
+      + ... UPDATE my account credentials
+      + ... BONUS: change my membership plan
+      + ... DELETE my account by cancelling membership
+    + I can switch my current profile
 ## Cat Videos
 ### Viewing Videos
 - As a logged-in user, I want to be able to view a selection of cat videos.
@@ -50,16 +60,12 @@
   * When I'm on the ```/watch/:videoId``` page:
     + I can view the video, on an interactive player.
     + I can watch a randomly selected video (Watch a video)
-## Profile Page / Account Settings
-### Profiles
+## Bookmarks
 - As a logged-in user
-  * While on the ```/account/:userId``` page
-    + I can ADD/DELETE profiles (up to 5) each with their own likes and bookmarks
-      + ... UPDATE my profile settings such as: username, icon
-      + ... UPDATE my account credentials
-      + ... BONUS: change my membership plan
-      + ... DELETE my account by cancelling membership
-    + I can switch my current profile
+  * While on the ```/browse``` page
+    + I can ADD/DELETE bookmarks when I hover over the movie component and click on the bookmark icon
+  * While on the ```/bookmarks/:userId``` page
+    + I can view and DELETE bookmarks for my profile
 ## Searching Videos
 ### Search
 - As a logged-in user
@@ -72,10 +78,4 @@
   * While on the ```/browse``` page
     + I can filter through videos by movie/video tags
 
-## Bookmarks
-- As a logged-in user
-  * While on the ```/browse``` page
-    + I can ADD/DELETE bookmarks when I hover over the movie component and click on the bookmark icon
-  * While on the ```/bookmarks/:userId``` page
-    + I can view and DELETE bookmarks for my profile
     

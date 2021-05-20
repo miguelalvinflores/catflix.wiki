@@ -39,6 +39,8 @@
 ## Profile Page / Account Settings
 ### Profiles
 - As a logged-in user
+  * Upon successful login and redirect to ```/browse``` 
+    + I want to be presented the option of choosing which profile to continue with
   * While on the ```/account/:userId``` page
     + I can ADD/DELETE profiles (up to 5) each with their own likes and bookmarks
       + ... UPDATE my profile settings such as: username, icon

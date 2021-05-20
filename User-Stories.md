@@ -35,7 +35,6 @@
   * While browsing for videos:
     + I can log out of my account and be redirected to the landing page.    
       + ... so that I can easily log out to keep my information secure.
-      + Bonus: ... and receive a message that confirms I have been logged out.
 ## Profile Page / Account Settings
 ### Profiles
 - As a logged-in user

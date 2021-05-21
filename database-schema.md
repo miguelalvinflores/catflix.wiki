@@ -49,6 +49,18 @@
 |cast         | string      | not null    |
 
 
+## ```bookmarks```
+| Column Name |  Data Type  |   Details   |
+| ----------- | ----------- | ----------- |
+|id           | integer     | not null, primary key|
+|profileId    | integer     | not null, foreign key |
+|movieId      | integer     | not null, foreign key |
+|created_at   | datetime    | not null |
+|updated_at   | datetime    | not null |
++ ```profileId``` references ```profiles``` table
++ ```movieId``` references ```movies``` table
+
+
 ## ```likes```
 | Column Name |  Data Type  |   Details   |
 | ----------- | ----------- | ----------- |

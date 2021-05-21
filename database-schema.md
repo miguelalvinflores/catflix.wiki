@@ -1,3 +1,5 @@
+![catflix database](https://user-images.githubusercontent.com/50999855/119175936-53589980-ba1f-11eb-9ae9-b7309fb18adc.PNG)
+
 ## ```account```
 | Column Name |  Data Type  |   Details   |
 | ----------- | ----------- | ----------- |

@@ -33,5 +33,11 @@ This page displays the list of available movies with which a logged-in user can 
 ## ```/search-page```
 ### Search Page
 This page displays movies matching what the user has typed into the search bar. They could then update the list of movies via changing the their search terms. 
-+ ```GET /search-page```
++ ```POST /search-page```
+
+
+## ```/watch/movies/:id```
+### Watch Movie Page
+This page displays movie player that runs the selected movie. They could bookmark, like/unlike the specific movie, as well as controlling the movie player. 
++ ```GET /watch/movies/:id```
 

@@ -13,7 +13,7 @@ This page displays a signup form.
 
 ## ```/```
 ### Homepage(Splash Page)
-This page displays the splash page with and option to either sign-in or login an account. Moreover, the splash page would contain additional information regarding what the site could offer to its members. Logged-in users will be redirected to ```/browse`` page.
+This page displays the splash page with an option to either sign-in or login an account. Moreover, the splash page would contain additional information regarding what the site could offer to its members. Logged-in users will be redirected to ```/browse`` page.
 + ```GET /```
 
 ## ```/account/:id/profiles```

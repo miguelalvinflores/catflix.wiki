@@ -1,6 +1,6 @@
 ![Untitled](https://user-images.githubusercontent.com/73340706/119372983-c9057500-bc6c-11eb-81f2-17fd122e779e.png)
 
-## ```account```
+## ```users```
 | Column Name |  Data Type  |   Details   |
 | ----------- | ----------- | ----------- |
 | id          | integer    | not null, primary key|

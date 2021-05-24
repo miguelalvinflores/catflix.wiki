@@ -49,6 +49,7 @@
 |image        | string      | not null    |
 |description  | string      | not null    |
 |cast         | string      | not null    |
+|url          | string      | not null    |
 
 
 ## ```bookmarks```
@@ -69,6 +70,7 @@
 |id           | integer     | not null, primary key|
 |profileId    | integer     | not null, foreign key |
 |movieId      | integer     | not null, foreign key |
+|upvoteDownvote| integer    | not null    |
 |created_at   | datetime    | not null |
 |updated_at   | datetime    | not null |
 + ```profileId``` references ```profiles``` table
